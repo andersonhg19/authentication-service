@@ -25,6 +25,8 @@
             ${project.build.directory}/site/jacoco/jacoco.xml
         </sonar.coverage.jacoco.xmlReportPaths>
         <sonar.coverage.exclusions>
+            **/AuthenticationApplication.java,
+            **/infrastructure/config/**,
             **/application/service/ManageUserRegistrationService.java,
             **/application/service/RegisterService.java,
             **/application/port/in/**,
